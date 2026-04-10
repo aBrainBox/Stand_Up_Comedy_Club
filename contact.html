@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us - The Comedy Hub</title>
+    <title>Contact Us - Giggle</title>
     
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
     
@@ -17,38 +17,47 @@
             display: grid;
             grid-template-columns: 1fr;
             gap: var(--space-8);
-            max-width: 900px;
+            max-width: 800px; /* Standardized for single column stack */
             margin: 0 auto;
         }
 
         @media(min-width: 768px) {
             .contact-grid {
-                grid-template-columns: 1fr 1fr;
-                align-items: start;
+                width: 100%;
             }
+        }
+
+        .contact-grid h2 {
+            font-size: clamp(1.5rem, 3vw, 2rem); /* Reduced from default large headings */
+            margin-bottom: var(--space-4);
+            font-weight: 600;
         }
 
         .contact-info-box {
             background-color: var(--bg-secondary);
-            padding: var(--space-6);
+            padding: var(--space-8) var(--space-6); /* Increased vertical padding */
             border-radius: var(--radius-lg);
             border: 1px solid var(--border);
-            height: 100%;
+            text-align: center; /* Center all text */
+        }
+
+        .contact-info-box h2 {
+            margin-bottom: var(--space-8) !important; /* Force more space below heading */
         }
 
         .contact-list {
             display: flex;
             flex-direction: column;
-            gap: var(--space-4);
-            margin-top: var(--space-6);
-            overflow: hidden; /* Prevent list from sticking out */
+            gap: var(--space-8); /* Increased gap between items */
+            margin-top: var(--space-8); /* Increased margin from heading */
         }
 
         .contact-item {
             display: flex;
-            align-items: flex-start;
+            flex-direction: column; /* Stack icon and text for centering */
+            align-items: center;
             gap: var(--space-3);
-            min-width: 0; /* Allow item to shrink */
+            min-width: 0;
         }
 
         .contact-item-content {
@@ -107,7 +116,7 @@
 
         .map-placeholder {
             width: 100%;
-            height: 300px;
+            height: 400px; /* Increased height */
             background-color: var(--border);
             border-radius: var(--radius-lg);
             display: flex;
@@ -115,7 +124,7 @@
             justify-content: center;
             color: var(--text-secondary);
             font-size: 1.25rem;
-            margin-top: var(--space-8);
+            margin-top: var(--space-12);
             border: 2px dashed var(--text-secondary);
         }
 
@@ -123,6 +132,7 @@
             display: flex;
             gap: var(--space-3);
             margin-top: var(--space-6);
+            justify-content: center; /* Center social buttons */
         }
 
         .social-btn {
@@ -184,24 +194,25 @@
         }
     </style>
 
-    <link rel="icon" type="image/svg+xml" href="assets/logo/favicon-32x32.svg">
-    <link rel="icon" type="image/svg+xml" sizes="16x16" href="assets/logo/favicon-16x16.svg">
-    <link rel="icon" type="image/svg+xml" sizes="48x48" href="assets/logo/favicon-48x48.svg">
+    <link rel="icon" type="image/svg+xml" href="assets/logo/logomark.svg">
+    
+    
 </head>
 <body>
     <header class="header">
         <div class="container navbar">
             <a href="index.html" class="nav-brand">
-                <img src="assets/logo/logo-transparent.svg" alt="Comedy Hub Logo" class="logo-img">
-                The Comedy Hub
+                <img src="assets/logo/logomark.svg" alt="Giggle Logo" class="logo-img">
+                Giggle
             </a>
                                                 <nav class="nav-menu" aria-label="Main Navigation">
                 <div class="nav-item"><a href="index.html" class="nav-link ">Home 1</a></div>
                 <div class="nav-item"><a href="home-2.html" class="nav-link ">Home 2</a></div>
+                <div class="nav-item"><a href="about.html" class="nav-link ">About</a></div>
                 <div class="nav-item"><a href="shows.html" class="nav-link ">Shows</a></div>
                 <div class="nav-item"><a href="booking.html" class="nav-link ">Booking</a></div>
                 <div class="nav-item"><a href="comedians.html" class="nav-link ">Comedians</a></div>
-                <div class="nav-item"><a href="about.html" class="nav-link ">About</a></div>
+                
                 <div class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></div>
                 <div class="nav-item mobile-only"><a href="login.html" class="nav-link ">Login</a></div>
                 <div class="nav-item mobile-only"><a href="signup.html" class="nav-link ">Sign Up</a></div>
@@ -303,12 +314,12 @@
                             </div>
                             
                             <div class="contact-item">
-                                <a href="mailto:hello@thecomedyhub.example.com" class="contact-icon" aria-label="Email Us">
+                                <a href="mailto:hello@theGiggle.example.com" class="contact-icon" aria-label="Email Us">
                                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
                                 </a>
                                 <div class="contact-item-content">
                                     <h4 style="margin: 0; font-size: 1.125rem;">Email</h4>
-                                    <p class="contact-item-text"><a href="mailto:hello@thecomedyhub.example.com" style="color: inherit; text-decoration: none;">hello@thecomedyhub.example.com</a></p>
+                                    <p class="contact-item-text"><a href="mailto:hello@theGiggle.example.com" style="color: inherit; text-decoration: none;">hello@theGiggle.example.com</a></p>
                                     <p class="contact-item-text" style="font-size: 0.875rem; color: var(--text-secondary);">Expect a reply within 24 hours.</p>
                                 </div>
                             </div>
@@ -338,7 +349,7 @@
             </div>
 
             <!-- Google Map Placeholder -->
-            <div class="container" style="margin-top: var(--space-8); max-width: 900px;">
+            <div class="container" style="margin-top: var(--space-12); max-width: 1100px;">
                 <iframe 
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1683900000000!5m2!1sen!2sus" 
                     width="100%" 
@@ -360,8 +371,8 @@
                 <!-- Brand & Description -->
                 <div>
                     <a href="index.html" class="nav-brand" style="margin-bottom: var(--space-3);">
-                        <img src="assets/logo/logo-transparent.svg" alt="Comedy Hub Logo" class="logo-img">
-                        The Comedy Hub
+                        <img src="assets/logo/logomark.svg" alt="Giggle Logo" class="logo-img">
+                        Giggle
                     </a>
                     <p style="color: var(--text-secondary); margin-bottom: var(--space-4); line-height: 1.6;">The premium destination for live stand-up comedy in the heart of the city. Join us for unforgettable nights of laughter, featuring top-tier headliners and rising stars.</p>
                     <div style="display: flex; gap: var(--space-3);">
@@ -402,7 +413,7 @@
                         </li>
                         <li style="display: flex; align-items: center; gap: var(--space-2);">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                            <a href="mailto:hello@thecomedyhub.example.com" class="footer-link">hello@thecomedyhub.example.com</a>
+                            <a href="mailto:hello@theGiggle.example.com" class="footer-link">hello@theGiggle.example.com</a>
                         </li>
                         <li style="display: flex; align-items: center; gap: var(--space-2);">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
@@ -414,7 +425,7 @@
             </div>
             
             <div style="text-align: center; border-top: 1px solid var(--border); padding-top: var(--space-4); color: var(--text-secondary); margin-top: var(--space-6);">
-                <p style="margin: 0;">&copy; 2026 The Comedy Hub. All rights reserved.</p>
+                <p style="margin: 0;">&copy; 2026 Giggle. All rights reserved.</p>
             </div>
         </div>
     </footer>
@@ -481,6 +492,15 @@
     </script>
 </body>
 </html>
+
+
+
+
+
+
+
+
+
 
 
 

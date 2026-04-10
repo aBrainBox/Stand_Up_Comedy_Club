@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign Up - The Comedy Hub</title>
+    <title>Sign Up - Giggle</title>
     
-        <link rel="icon" type="image/svg+xml" href="assets/logo/favicon-32x32.svg">
-    <link rel="icon" type="image/svg+xml" sizes="16x16" href="assets/logo/favicon-16x16.svg">
-    <link rel="icon" type="image/svg+xml" sizes="48x48" href="assets/logo/favicon-48x48.svg">
+        <link rel="icon" type="image/svg+xml" href="assets/logo/logomark.svg">
+    
+    
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="assets/css/variables.css">
@@ -28,7 +28,7 @@
         
         .auth-card {
             width: 100%;
-            max-width: 400px;
+            max-width: 480px;
             background: var(--bg-secondary);
             border: 1px solid var(--border);
             border-radius: var(--radius-lg);
@@ -72,7 +72,7 @@
 
         .form-label {
             color: var(--text-primary);
-            font-weight: 700;
+            font-weight: 600;
             font-size: 0.75rem; /* Slightly smaller for professional look */
             text-transform: uppercase;
             letter-spacing: 2px;
@@ -106,7 +106,7 @@
 
         .auth-card .btn-primary {
             padding: 1.25rem;
-            font-weight: 800;
+            font-weight: 600;
             letter-spacing: 2px;
             text-transform: uppercase;
             margin-top: 2rem;
@@ -209,7 +209,7 @@
 
         .auth-footer a {
             color: var(--accent);
-            font-weight: 700;
+            font-weight: 600;
             margin-left: 4px;
         }
 
@@ -303,11 +303,11 @@
     <main class="auth-container" style="padding: var(--space-8) var(--space-4);">
         <div class="auth-card">
             <div class="auth-header">
-                <a href="index.html" class="auth-logo" style="display: flex; flex-direction: row; align-items: center; justify-content: center; text-decoration: none; gap: var(--space-3); margin-bottom: 1.5rem;">
-                    <img src="assets/logo/logo-transparent.svg" alt="The Comedy Hub logo" class="logo-img" width="56" height="56">
-                    <span style="font-family: var(--font-heading); font-size: clamp(1.25rem, 4vw, 1.85rem); font-weight: 800; color: var(--accent); letter-spacing: 1px; white-space: nowrap;">The Comedy Hub</span>
+                <a href="index.html" class="auth-logo">
+                    <img src="assets/logo/logomark.svg" alt="Giggle logo" class="logo-img">
+                    Giggle
                 </a>
-                <h1 style="font-size: 2rem; color: var(--text-primary); margin-bottom: 0.5rem; font-family: var(--font-heading); font-weight: 800;">Create Account</h1>
+                <h1 style="font-size: 2rem; color: var(--text-primary); margin-bottom: 0.5rem; font-family: var(--font-heading); font-weight: 600;">Create Account</h1>
                 <p class="auth-subtitle">Join us to book tickets and save your favorite shows.</p>
             </div>
 
@@ -372,6 +372,12 @@
                         <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
                     </svg>
                     Facebook
+                </button>
+                <button class="btn-social" type="button">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12.062 3c-1.125 0-2.313.688-3.047 1.563-.672.781-1.156 1.844-1.047 2.875 1 .047 2.062-.578 2.766-1.406.656-.766 1.078-1.781.984-2.812-.125-.094-.422-.219-.656-.219zm1.094 5.25c-1.141 0-2.141.688-2.734.688s-1.5-.688-2.422-.688c-2.328 0-4.391 1.953-4.391 5.375 0 3.391 2.5 7.375 4.813 7.375.766 0 1.531-.469 2.188-.469s1.375.469 2.219.469c2.375 0 4.25-3.844 4.25-3.859-.047-.031-2.484-1.156-2.516-4.047-.047-2.453 1.688-3.625 1.766-3.688-1.094-1.594-2.703-1.844-3.172-1.844z"/>
+                    </svg>
+                    Apple
                 </button>
             </div>
 
@@ -480,5 +486,11 @@
     </script>
 </body>
 </html>
+
+
+
+
+
+
 
 
