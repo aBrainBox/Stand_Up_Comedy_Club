@@ -188,11 +188,13 @@
   font-weight: 600;
   color: var(--accent);
   text-decoration: none;
-  display: flex !important;
+  display: inline-flex !important;
   flex-direction: row;
   align-items: center;
-  gap: var(--space-1);
+  justify-content: center;
+  gap: var(--space-2); /* Increased gap slightly for better clarity */
   letter-spacing: -0.5px;
+  text-shadow: 0 0 15px rgba(251, 191, 36, 0.2);
   white-space: nowrap !important;
   flex-shrink: 0;
   justify-self: start;
@@ -215,16 +217,20 @@
 }
 
 .logo-img {
-  width: 2.5rem; /* Standardized logo size */
-  height: 2.5rem;
+  width: 2.75rem; /* Slightly larger for prominence */
+  height: 2.75rem;
   display: block;
   flex-shrink: 0;
-  filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.6)); /* Black highlight for Light Mode */
-  transition: transform var(--transition-fast);
+  filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.3)); /* Subtle amber glow for light mode */
+  transition: all var(--transition-normal);
 }
 
 [data-theme="dark"] .logo-img {
-  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.9)); /* White highlight for Dark Mode */
+  filter: drop-shadow(0 0 12px rgba(251, 191, 36, 0.6)); /* Vibrant neon glow for dark mode */
+}
+
+.auth-logo {
+  margin-bottom: var(--space-4);
 }
 
 .nav-menu {
